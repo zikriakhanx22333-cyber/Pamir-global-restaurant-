@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-matte-black: #0B0B0B;
+    --color-royal-gold: #D4AF37;
+    --color-gold-light: #F3E5AB;
+    --color-gold-dark: #997A15;
+    --color-navy: #070D1E;
+    --color-amber: #D97706;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #0B0B0B;
+    color: #F3F4F6;
+    overflow-x: hidden;
+  }
+
+  /* Font Families */
+  .font-serif-luxury {
+    font-family: 'Playfair Display', 'Cormorant Garamond', 'Georgia', serif;
+  }
+
+  .font-arabic {
+    font-family: 'Cairo', 'Amiri', serif;
+  }
+
+  .font-amiri {
+    font-family: 'Amiri', serif;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0B0B;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #D4AF37 0%, #997A15 100%);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F3E5AB;
+}
+
+/* Metallic Gold Gradient Text */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FFF6D1 0%, #D4AF37 35%, #F3E5AB 60%, #AA820A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #D4AF37 0%, #B58F22 50%, #997A15 100%);
+}
+
+.gold-glow {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.35);
+}
+
+.gold-glow-hover:hover {
+  box-shadow: 0 0 30px rgba(212, 175, 55, 0.5);
+  border-color: #D4AF37;
+}
+
+/* Royal Islamic Arch Border Frame */
+.arch-border {
+  border-radius: 120px 120px 16px 16px;
+}
+
+/* Glassmorphism */
+.glass-panel {
+  background: rgba(18, 18, 18, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.glass-panel-gold {
+  background: linear-gradient(180deg, rgba(212, 175, 55, 0.08) 0%, rgba(11, 11, 11, 0.85) 100%);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+/* Steam Animation */
+@keyframes steamRise {
+  0% {
+    transform: translateY(0) scaleX(1);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.6;
+  }
+  70% {
+    opacity: 0.3;
+  }
+  100% {
+    transform: translateY(-40px) scaleX(1.4);
+    opacity: 0;
+  }
+}
+
+.steam-particle {
+  position: absolute;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: steamRise 3s infinite ease-out;
+}
+
+.steam-1 {
+  width: 30px;
+  height: 30px;
+  left: 30%;
+  animation-delay: 0s;
+}
+
+.steam-2 {
+  width: 45px;
+  height: 45px;
+  left: 50%;
+  animation-delay: 1s;
+}
+
+.steam-3 {
+  width: 25px;
+  height: 25px;
+  left: 65%;
+  animation-delay: 2s;
+}
+
+/* Floating Animation */
+@keyframes floatGentle {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(1deg); }
+}
+
+.animate-float {
+  animation: floatGentle 6s ease-in-out infinite;
+}
+
+/* Shimmer Light */
+@keyframes goldShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.shimmer-gold {
+  background: linear-gradient(90deg, rgba(212, 175, 55, 0) 0%, rgba(243, 229, 171, 0.4) 50%, rgba(212, 175, 55, 0) 100%);
+  background-size: 200% 100%;
+  animation: goldShimmer 3s infinite;
+}
+
+/* Geometric Pattern Background */
+.bg-arabic-pattern {
+  background-image: radial-gradient(rgba(212, 175, 55, 0.12) 1px, transparent 1px), radial-gradient(rgba(212, 175, 55, 0.08) 1px, #0B0B0B 1px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+}
+

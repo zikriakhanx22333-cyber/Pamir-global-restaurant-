@@ -1,0 +1,6 @@
+{
+  "name": "PAMIR Global Restaurant",
+  "description": "Ultra luxury Arabic royal style restaurant website for PAMIR Global Restaurant (PGR) in Jeddah, featuring authentic Afghan, Pakistani, and Arabic cuisine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
